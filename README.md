@@ -253,3 +253,25 @@ Dashboard screenshots will be added here.
 ## Disclaimer
 
 This project uses synthetic Salesforce-style data for educational and portfolio purposes. It is not an official Salesforce product.
+
+
+## Dashboard Screenshots
+
+### 1. Dashboard Overview
+![Dashboard Overview](screenshots/01-dashboard-overview.png)
+
+### 2. Risk Distribution
+![Risk Distribution](screenshots/02-risk-distribution.png)
+
+### 3. Upcoming Renewal Timeline
+![Renewal Timeline](screenshots/03-renewal-timeline.png)
+
+### 4. Priority Renewal Contracts
+![Priority Contracts](screenshots/04-priority-contracts.png)
+
+### 5. Risk Scoring Methodology
+![Risk Methodology](screenshots/05-risk-methodology.png)
+
+### 6. Automated Test Results
+![Test Results](screenshots/06-test-results.png)
+
